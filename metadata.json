@@ -1,0 +1,6 @@
+{
+  "name": "PadOS Desktop",
+  "description": "A macOS Sequoia/Sonoma-inspired desktop launcher for Android tablets with window management, dock magnification, Finder file manager, widgets, and Control Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
